@@ -7,4 +7,5 @@ Welcome to the WebBaihe wiki!
 我们需要一个产品经理帮我们设计第二和第三阶段的需求，如果你满足以下两点
 * 在杭州或深圳工作
 * 熟悉辩论和UGC社区产品设计
+
 请发送简历至邮箱xiongjiyuan001@163.com
