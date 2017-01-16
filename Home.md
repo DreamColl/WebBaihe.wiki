@@ -10,5 +10,5 @@
 
 请发送简历至邮箱xiongjiyuan001@163.com
 
-<p style="text-align:center">捭阖技术部<\p>
-<p style="text-align:center">2017.01.16<\p>
+<p align="right">捭阖技术部</p>
+<p align="right">2017.01.16</p>
