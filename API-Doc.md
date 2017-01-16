@@ -26,18 +26,6 @@ Permission: **none**
 
 
 
-### 使用token
-
-header中加入
-
-```json
-{
-  "Authorization": "Token d541cb93754ffe006a38e97519780ce02be52f58"
-}
-```
-
-
-
 ## Articals
 
 ### 获取文章列表
@@ -258,3 +246,35 @@ Permission: **none**
 **DELETE|PUT|PATCH /api/form/:id/**
 
 参数参考增查
+
+
+
+## 文件上传
+
+考虑安全性和存储便捷性，文件存储不应该存到服务器硬盘里，应该存到七牛云会比较好。
+
+### 文件上传
+
+**POST /api/upload/file/**
+
+Permission: **none**
+
+#### Response
+
+```json
+{
+    "id": 6,
+    "created": "2017-01-16T14:54:19.318576Z",
+    "upload": "http://127.0.0.1:8000/files/2017/01/16/requirements.txt"
+}
+```
+
+### 图片上传
+
+**POST /api/upload/image/**
+
+Permission: **none**
+
+#### Response
+
+同上
