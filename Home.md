@@ -10,5 +10,7 @@
 
 请发送简历至邮箱xiongjiyuan001@163.com
 
+我们的协作工具迁移到了coding.net，该仓库暂时被搁置
+
 <p align="right">捭阖技术部</p>
-<p align="right">2017.01.16</p>
+<p align="right">2017.01.29</p>
